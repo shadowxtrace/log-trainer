@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+.env.*
+!.env.example
+
+# Local Codex/project planning files
+.agents/
+LOG_TRAINER_BUILD_PLAN.md
+ai_implementation_plan.md
+SYSTEMS_LAB_MASTER_PLAN.md
+
+# Generated challenge data
+workspace/challenge/*
+workspace/submission/answer.txt
+workspace/submission/solution.py
+workspace/iterations.json
+
+# Keep empty runtime directories in the repository
+!workspace/challenge/.gitkeep
+!workspace/submission/.gitkeep

@@ -1,0 +1,7 @@
+[project]
+name = "log-trainer"
+version = "0.1.0"
+description = "Randomized log-parsing challenges with grading and teaching feedback"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
